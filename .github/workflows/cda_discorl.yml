@@ -38,7 +38,7 @@ jobs:
       GYM_CDA_REF: ${{ inputs.gym_cda_ref || matrix.gym_cda_ref }}
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # DeepMind's disco_rl (the ChuaCheowHuan/disco_rl fork), pinned and
           # shipped unchanged as the top-level package `disco_rl`.
