@@ -44,7 +44,7 @@ jobs:
           # shipped unchanged as the top-level package `disco_rl`.
           submodules: true
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
